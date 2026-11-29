@@ -3000,3 +3000,6 @@ Continuous development and architecture note regarding security pattern #999.
 ### Log Entry #1000: performance
 Continuous development and architecture note regarding performance pattern #1000.
 
+### Log Entry #1794: linux
+Continuous development and architecture note regarding linux pattern #1794.
+
